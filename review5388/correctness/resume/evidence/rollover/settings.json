@@ -1,0 +1,7 @@
+{
+  "ranks": 2,
+  "workers": 2,
+  "checkpoint": 11,
+  "steps": 16,
+  "fixture": "tail"
+}

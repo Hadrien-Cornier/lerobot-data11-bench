@@ -1,0 +1,895 @@
+{
+  "single": {
+    "ranks": 1,
+    "workers": 0,
+    "checkpoint": 3,
+    "steps": 8,
+    "fixture": "fixture",
+    "by_rank": [
+      {
+        "rank": 0,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            280,
+            520,
+            414,
+            434
+          ],
+          [
+            238,
+            255,
+            192,
+            232
+          ],
+          [
+            766,
+            565,
+            401,
+            288
+          ],
+          [
+            776,
+            529,
+            349,
+            760
+          ],
+          [
+            261,
+            644,
+            447,
+            595
+          ]
+        ],
+        "observed_ids": [
+          [
+            570,
+            664,
+            494,
+            753
+          ],
+          [
+            101,
+            175,
+            481,
+            429
+          ],
+          [
+            682,
+            642,
+            455,
+            34
+          ],
+          [
+            280,
+            520,
+            414,
+            434
+          ],
+          [
+            238,
+            255,
+            192,
+            232
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true
+      }
+    ],
+    "reference_distinct": 32,
+    "interrupted_distinct": 20,
+    "absent_by_end": [
+      261,
+      288,
+      349,
+      401,
+      447,
+      529,
+      565,
+      595,
+      644,
+      760,
+      766,
+      776
+    ],
+    "cross_rank_overlap": []
+  },
+  "workers": {
+    "ranks": 1,
+    "workers": 2,
+    "checkpoint": 3,
+    "steps": 8,
+    "fixture": "fixture",
+    "by_rank": [
+      {
+        "rank": 0,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            759,
+            570,
+            758,
+            451
+          ],
+          [
+            623,
+            99,
+            335,
+            404
+          ],
+          [
+            517,
+            521,
+            682,
+            234
+          ],
+          [
+            282,
+            610,
+            373,
+            256
+          ],
+          [
+            741,
+            575,
+            515,
+            180
+          ]
+        ],
+        "observed_ids": [
+          [
+            14,
+            35,
+            347,
+            114
+          ],
+          [
+            151,
+            695,
+            223,
+            539
+          ],
+          [
+            421,
+            376,
+            79,
+            291
+          ],
+          [
+            759,
+            570,
+            758,
+            451
+          ],
+          [
+            623,
+            99,
+            335,
+            404
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true
+      }
+    ],
+    "reference_distinct": 32,
+    "interrupted_distinct": 20,
+    "absent_by_end": [
+      180,
+      234,
+      256,
+      282,
+      373,
+      515,
+      517,
+      521,
+      575,
+      610,
+      682,
+      741
+    ],
+    "cross_rank_overlap": []
+  },
+  "ranks": {
+    "ranks": 2,
+    "workers": 2,
+    "checkpoint": 3,
+    "steps": 8,
+    "fixture": "fixture",
+    "by_rank": [
+      {
+        "rank": 0,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            61,
+            52,
+            47,
+            26
+          ],
+          [
+            336,
+            368,
+            335,
+            347
+          ],
+          [
+            649,
+            56,
+            480,
+            14
+          ],
+          [
+            397,
+            432,
+            273,
+            359
+          ],
+          [
+            81,
+            484,
+            36,
+            35
+          ]
+        ],
+        "observed_ids": [
+          [
+            282,
+            247,
+            385,
+            430
+          ],
+          [
+            655,
+            16,
+            100,
+            59
+          ],
+          [
+            403,
+            281,
+            291,
+            327
+          ],
+          [
+            61,
+            52,
+            47,
+            26
+          ],
+          [
+            336,
+            368,
+            335,
+            347
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true,
+        "replay_matches_next_batches": true
+      },
+      {
+        "rank": 1,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            513,
+            537,
+            554,
+            522
+          ],
+          [
+            717,
+            693,
+            696,
+            748
+          ],
+          [
+            566,
+            527,
+            520,
+            576
+          ],
+          [
+            738,
+            446,
+            746,
+            775
+          ],
+          [
+            180,
+            219,
+            531,
+            544
+          ]
+        ],
+        "observed_ids": [
+          [
+            753,
+            740,
+            710,
+            708
+          ],
+          [
+            500,
+            170,
+            194,
+            220
+          ],
+          [
+            448,
+            679,
+            692,
+            447
+          ],
+          [
+            513,
+            537,
+            554,
+            522
+          ],
+          [
+            717,
+            693,
+            696,
+            748
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true,
+        "replay_matches_next_batches": true
+      }
+    ],
+    "reference_distinct": 64,
+    "interrupted_distinct": 40,
+    "absent_by_end": [
+      14,
+      35,
+      36,
+      56,
+      81,
+      180,
+      219,
+      273,
+      359,
+      397,
+      432,
+      446,
+      480,
+      484,
+      520,
+      527,
+      531,
+      544,
+      566,
+      576,
+      649,
+      738,
+      746,
+      775
+    ],
+    "cross_rank_overlap": []
+  },
+  "boundary": {
+    "ranks": 2,
+    "workers": 2,
+    "checkpoint": 10,
+    "steps": 15,
+    "fixture": "tail",
+    "by_rank": [
+      {
+        "rank": 0,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            73,
+            53,
+            69
+          ],
+          [
+            74,
+            60,
+            54,
+            59
+          ],
+          [
+            34,
+            46,
+            33,
+            17
+          ],
+          [
+            65,
+            61,
+            57,
+            66
+          ],
+          [
+            20,
+            81,
+            19,
+            21
+          ]
+        ],
+        "observed_ids": [
+          [
+            74,
+            60,
+            54,
+            59
+          ],
+          [
+            34,
+            46,
+            33,
+            17
+          ],
+          [
+            65,
+            61,
+            57,
+            66
+          ],
+          [
+            20,
+            81,
+            19,
+            21
+          ],
+          [
+            76,
+            49,
+            71,
+            63
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true
+      },
+      {
+        "rank": 1,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            2,
+            16
+          ],
+          [
+            44
+          ],
+          [
+            9,
+            85,
+            84,
+            6
+          ],
+          [
+            28,
+            29,
+            39,
+            36
+          ],
+          [
+            83,
+            14,
+            7,
+            82
+          ]
+        ],
+        "observed_ids": [
+          [
+            9,
+            85,
+            84,
+            6
+          ],
+          [
+            28,
+            29,
+            39,
+            36
+          ],
+          [
+            83,
+            14,
+            7,
+            82
+          ],
+          [
+            45,
+            22,
+            41,
+            24
+          ],
+          [
+            3,
+            31,
+            5,
+            8
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true
+      }
+    ],
+    "reference_distinct": 86,
+    "interrupted_distinct": 80,
+    "absent_by_end": [
+      2,
+      16,
+      44,
+      53,
+      69,
+      73
+    ],
+    "cross_rank_overlap": []
+  },
+  "rollover": {
+    "ranks": 2,
+    "workers": 2,
+    "checkpoint": 11,
+    "steps": 16,
+    "fixture": "tail",
+    "by_rank": [
+      {
+        "rank": 0,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            74,
+            60,
+            54,
+            59
+          ],
+          [
+            34,
+            46,
+            33,
+            17
+          ],
+          [
+            65,
+            61,
+            57,
+            66
+          ],
+          [
+            20,
+            81,
+            19,
+            21
+          ],
+          [
+            76,
+            49,
+            71,
+            63
+          ]
+        ],
+        "observed_ids": [
+          [
+            74,
+            60,
+            54,
+            59
+          ],
+          [
+            34,
+            46,
+            33,
+            17
+          ],
+          [
+            65,
+            61,
+            57,
+            66
+          ],
+          [
+            20,
+            81,
+            19,
+            21
+          ],
+          [
+            76,
+            49,
+            71,
+            63
+          ]
+        ],
+        "matches_next_batches": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "matches_opening_batches": true,
+        "replay_matches_next_batches": true
+      },
+      {
+        "rank": 1,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            44
+          ],
+          [
+            9,
+            85,
+            84,
+            6
+          ],
+          [
+            28,
+            29,
+            39,
+            36
+          ],
+          [
+            83,
+            14,
+            7,
+            82
+          ],
+          [
+            45,
+            22,
+            41,
+            24
+          ]
+        ],
+        "observed_ids": [
+          [
+            9,
+            85,
+            84,
+            6
+          ],
+          [
+            28,
+            29,
+            39,
+            36
+          ],
+          [
+            83,
+            14,
+            7,
+            82
+          ],
+          [
+            45,
+            22,
+            41,
+            24
+          ],
+          [
+            3,
+            31,
+            5,
+            8
+          ]
+        ],
+        "matches_next_batches": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "matches_opening_batches": true,
+        "replay_matches_next_batches": true
+      }
+    ],
+    "reference_distinct": 86,
+    "interrupted_distinct": 85,
+    "absent_by_end": [
+      44
+    ],
+    "cross_rank_overlap": []
+  },
+  "main": {
+    "ranks": 2,
+    "workers": 2,
+    "checkpoint": 3,
+    "steps": 8,
+    "fixture": "fixture",
+    "by_rank": [
+      {
+        "rank": 0,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            475,
+            16,
+            71,
+            60
+          ],
+          [
+            260,
+            380,
+            245,
+            278
+          ],
+          [
+            629,
+            62,
+            28,
+            29
+          ],
+          [
+            332,
+            324,
+            263,
+            392
+          ],
+          [
+            614,
+            15,
+            49,
+            653
+          ]
+        ],
+        "observed_ids": [
+          [
+            475,
+            16,
+            71,
+            60
+          ],
+          [
+            260,
+            380,
+            245,
+            278
+          ],
+          [
+            629,
+            62,
+            28,
+            29
+          ],
+          [
+            332,
+            324,
+            263,
+            392
+          ],
+          [
+            614,
+            15,
+            49,
+            653
+          ]
+        ],
+        "matches_next_batches": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "matches_opening_batches": false
+      },
+      {
+        "rank": 1,
+        "prefix_matches": true,
+        "expected_ids": [
+          [
+            148,
+            533,
+            159,
+            215
+          ],
+          [
+            459,
+            690,
+            758,
+            131
+          ],
+          [
+            200,
+            169,
+            154,
+            497
+          ],
+          [
+            703,
+            125,
+            768,
+            756
+          ],
+          [
+            233,
+            549,
+            230,
+            164
+          ]
+        ],
+        "observed_ids": [
+          [
+            148,
+            533,
+            159,
+            215
+          ],
+          [
+            459,
+            690,
+            758,
+            131
+          ],
+          [
+            200,
+            169,
+            154,
+            497
+          ],
+          [
+            703,
+            125,
+            768,
+            756
+          ],
+          [
+            233,
+            549,
+            230,
+            164
+          ]
+        ],
+        "matches_next_batches": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "matches_opening_batches": false
+      }
+    ],
+    "reference_distinct": 64,
+    "interrupted_distinct": 64,
+    "absent_by_end": [],
+    "cross_rank_overlap": []
+  }
+}

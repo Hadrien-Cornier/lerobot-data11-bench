@@ -1,0 +1,63 @@
+{
+  "seed": 1000,
+  "pool": 2,
+  "frames": 786,
+  "modes": {
+    "grouped": {
+      "reference_ok": true,
+      "reference_error": null,
+      "replays": {
+        "3": {
+          "expected": 783,
+          "observed": 783,
+          "missing": 0,
+          "extra": 0,
+          "mismatches_by_field": {},
+          "first_difference": null,
+          "exact_suffix": true,
+          "error": null,
+          "passed": true
+        },
+        "57": {
+          "expected": 729,
+          "observed": 729,
+          "missing": 0,
+          "extra": 0,
+          "mismatches_by_field": {},
+          "first_difference": null,
+          "exact_suffix": true,
+          "error": null,
+          "passed": true
+        }
+      }
+    },
+    "act100": {
+      "reference_ok": true,
+      "reference_error": null,
+      "replays": {
+        "3": {
+          "expected": 783,
+          "observed": 783,
+          "missing": 0,
+          "extra": 0,
+          "mismatches_by_field": {},
+          "first_difference": null,
+          "exact_suffix": true,
+          "error": null,
+          "passed": true
+        },
+        "57": {
+          "expected": 729,
+          "observed": 729,
+          "missing": 0,
+          "extra": 0,
+          "mismatches_by_field": {},
+          "first_difference": null,
+          "exact_suffix": true,
+          "error": null,
+          "passed": true
+        }
+      }
+    }
+  }
+}

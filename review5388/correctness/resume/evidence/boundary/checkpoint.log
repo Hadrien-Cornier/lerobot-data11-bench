@@ -1,0 +1,15 @@
+reference
+Training:   0%|          | 0/15 [00:00<?, ?step/s]INFO 2026-12-29 01:12:20 ot_train.py:838 Start offline training on a fixed dataset, with effective batch size: 8
+INFO 2026-12-29 01:12:30 ot_train.py:926 Checkpoint policy after step 10
+INFO 2026-12-29 01:12:41 ot_train.py:926 Checkpoint policy after step 15
+INFO 2026-12-29 01:12:41 t_train.py:1016 End of training
+prefix
+Training:   0%|          | 0/15 [00:00<?, ?step/s]INFO 2026-12-29 01:12:48 ot_train.py:838 Start offline training on a fixed dataset, with effective batch size: 8
+INFO 2026-12-29 01:12:57 ot_train.py:926 Checkpoint policy after step 10
+Rank 1 stopped after checkpoint 10
+Rank 0 stopped after checkpoint 10
+resumed
+WARNING 2026-12-29 01:13:04 ot_train.py:434 Resuming training at step 10. The streaming reader restarts its data pass; previously consumed examples can repeat.
+Training:   0%|          | 0/5 [00:00<?, ?step/s]INFO 2026-12-29 01:13:04 ot_train.py:838 Start offline training on a fixed dataset, with effective batch size: 8
+INFO 2026-12-29 01:13:12 ot_train.py:926 Checkpoint policy after step 15
+INFO 2026-12-29 01:13:13 t_train.py:1016 End of training

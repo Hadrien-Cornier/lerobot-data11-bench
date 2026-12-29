@@ -1,0 +1,293 @@
+{
+  "fixture": "tail",
+  "horizon": 100,
+  "batch_size": 4,
+  "seed": 1000,
+  "workers_per_rank": 2,
+  "expected": 86,
+  "observed_unique": 86,
+  "cross_rank_intersection": [],
+  "missing": [],
+  "unexpected": [],
+  "duplicate_count": 0,
+  "camera_frames_checked": 258,
+  "max_pixel_error": 0,
+  "ranks": [
+    {
+      "rank": 0,
+      "count": 43,
+      "unique": 43,
+      "worker_counts": {
+        "0": 31,
+        "1": 12
+      },
+      "batch_count": 11,
+      "partial_batches": [
+        {
+          "step": 11,
+          "worker": 0,
+          "ids": [
+            73,
+            53,
+            69
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "step": 1,
+          "worker": 0,
+          "ids": [
+            74,
+            60,
+            54,
+            59
+          ]
+        },
+        {
+          "step": 2,
+          "worker": 1,
+          "ids": [
+            34,
+            46,
+            33,
+            17
+          ]
+        },
+        {
+          "step": 3,
+          "worker": 0,
+          "ids": [
+            65,
+            61,
+            57,
+            66
+          ]
+        },
+        {
+          "step": 4,
+          "worker": 1,
+          "ids": [
+            20,
+            81,
+            19,
+            21
+          ]
+        },
+        {
+          "step": 5,
+          "worker": 0,
+          "ids": [
+            76,
+            49,
+            71,
+            63
+          ]
+        },
+        {
+          "step": 6,
+          "worker": 1,
+          "ids": [
+            18,
+            80,
+            79,
+            32
+          ]
+        },
+        {
+          "step": 7,
+          "worker": 0,
+          "ids": [
+            51,
+            50,
+            64,
+            77
+          ]
+        },
+        {
+          "step": 8,
+          "worker": 0,
+          "ids": [
+            56,
+            72,
+            67,
+            58
+          ]
+        },
+        {
+          "step": 9,
+          "worker": 0,
+          "ids": [
+            68,
+            52,
+            47,
+            55
+          ]
+        },
+        {
+          "step": 10,
+          "worker": 0,
+          "ids": [
+            62,
+            70,
+            48,
+            75
+          ]
+        },
+        {
+          "step": 11,
+          "worker": 0,
+          "ids": [
+            73,
+            53,
+            69
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 1,
+      "count": 43,
+      "unique": 43,
+      "worker_counts": {
+        "0": 22,
+        "1": 21
+      },
+      "batch_count": 12,
+      "partial_batches": [
+        {
+          "step": 11,
+          "worker": 0,
+          "ids": [
+            2,
+            16
+          ]
+        },
+        {
+          "step": 12,
+          "worker": 1,
+          "ids": [
+            44
+          ]
+        }
+      ],
+      "batches": [
+        {
+          "step": 1,
+          "worker": 0,
+          "ids": [
+            9,
+            85,
+            84,
+            6
+          ]
+        },
+        {
+          "step": 2,
+          "worker": 1,
+          "ids": [
+            28,
+            29,
+            39,
+            36
+          ]
+        },
+        {
+          "step": 3,
+          "worker": 0,
+          "ids": [
+            83,
+            14,
+            7,
+            82
+          ]
+        },
+        {
+          "step": 4,
+          "worker": 1,
+          "ids": [
+            45,
+            22,
+            41,
+            24
+          ]
+        },
+        {
+          "step": 5,
+          "worker": 0,
+          "ids": [
+            3,
+            31,
+            5,
+            8
+          ]
+        },
+        {
+          "step": 6,
+          "worker": 1,
+          "ids": [
+            23,
+            27,
+            78,
+            26
+          ]
+        },
+        {
+          "step": 7,
+          "worker": 0,
+          "ids": [
+            12,
+            0,
+            1,
+            10
+          ]
+        },
+        {
+          "step": 8,
+          "worker": 1,
+          "ids": [
+            30,
+            25,
+            35,
+            40
+          ]
+        },
+        {
+          "step": 9,
+          "worker": 0,
+          "ids": [
+            13,
+            4,
+            15,
+            11
+          ]
+        },
+        {
+          "step": 10,
+          "worker": 1,
+          "ids": [
+            42,
+            37,
+            43,
+            38
+          ]
+        },
+        {
+          "step": 11,
+          "worker": 0,
+          "ids": [
+            2,
+            16
+          ]
+        },
+        {
+          "step": 12,
+          "worker": 1,
+          "ids": [
+            44
+          ]
+        }
+      ]
+    }
+  ]
+}

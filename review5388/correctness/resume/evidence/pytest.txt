@@ -1,0 +1,4 @@
+
+Testing with DEVICE='mps'
+.                                                                        [100%]
+1 passed in 10.62s
